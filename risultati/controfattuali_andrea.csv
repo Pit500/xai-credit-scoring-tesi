@@ -1,0 +1,361 @@
+durata_mesi,importo_DM,risparmi,garanti,p_insolvenza,esito,n_modifiche,costo
+20,4272,nessun risparmio / ignoto,nessuno,0.615,respinto,0,0.0
+18,4272,nessun risparmio / ignoto,nessuno,0.635,respinto,1,0.1
+20,3844,nessun risparmio / ignoto,nessuno,0.37,approvato,1,0.1
+20,3417,nessun risparmio / ignoto,nessuno,0.448,approvato,1,0.2
+15,4272,nessun risparmio / ignoto,nessuno,0.494,approvato,1,0.25
+20,2990,nessun risparmio / ignoto,nessuno,0.434,approvato,1,0.3
+12,4272,nessun risparmio / ignoto,nessuno,0.486,approvato,1,0.4
+20,2563,nessun risparmio / ignoto,nessuno,0.463,approvato,1,0.4
+20,2136,nessun risparmio / ignoto,nessuno,0.487,approvato,1,0.5
+20,4272,nessun risparmio / ignoto,garante,0.533,respinto,1,0.5
+20,4272,< 100 DM,nessuno,0.499,approvato,1,0.5
+9,4272,nessun risparmio / ignoto,nessuno,0.535,respinto,1,0.55
+6,4272,nessun risparmio / ignoto,nessuno,0.479,approvato,1,0.7
+20,4272,100-500 DM,nessuno,0.416,approvato,1,1.0
+20,4272,500-1.000 DM,nessuno,0.321,approvato,1,1.5
+20,4272,≥ 1.000 DM,nessuno,0.356,approvato,1,2.0
+18,3844,nessun risparmio / ignoto,nessuno,0.371,approvato,2,0.2
+18,3417,nessun risparmio / ignoto,nessuno,0.449,approvato,2,0.3
+15,3844,nessun risparmio / ignoto,nessuno,0.221,approvato,2,0.35
+18,2990,nessun risparmio / ignoto,nessuno,0.434,approvato,2,0.4
+15,3417,nessun risparmio / ignoto,nessuno,0.272,approvato,2,0.45
+12,3844,nessun risparmio / ignoto,nessuno,0.21,approvato,2,0.5
+18,2563,nessun risparmio / ignoto,nessuno,0.464,approvato,2,0.5
+15,2990,nessun risparmio / ignoto,nessuno,0.261,approvato,2,0.55
+12,3417,nessun risparmio / ignoto,nessuno,0.26,approvato,2,0.6
+18,2136,nessun risparmio / ignoto,nessuno,0.487,approvato,2,0.6
+18,4272,nessun risparmio / ignoto,garante,0.554,respinto,2,0.6
+18,4272,< 100 DM,nessuno,0.521,respinto,2,0.6
+20,3844,nessun risparmio / ignoto,garante,0.296,approvato,2,0.6
+20,3844,< 100 DM,nessuno,0.287,approvato,2,0.6
+9,3844,nessun risparmio / ignoto,nessuno,0.245,approvato,2,0.65
+15,2563,nessun risparmio / ignoto,nessuno,0.269,approvato,2,0.65
+12,2990,nessun risparmio / ignoto,nessuno,0.249,approvato,2,0.7
+20,3417,nessun risparmio / ignoto,garante,0.367,approvato,2,0.7
+20,3417,< 100 DM,nessuno,0.357,approvato,2,0.7
+9,3417,nessun risparmio / ignoto,nessuno,0.3,approvato,2,0.75
+15,2136,nessun risparmio / ignoto,nessuno,0.281,approvato,2,0.75
+15,4272,nessun risparmio / ignoto,garante,0.415,approvato,2,0.75
+15,4272,< 100 DM,nessuno,0.416,approvato,2,0.75
+6,3844,nessun risparmio / ignoto,nessuno,0.213,approvato,2,0.8
+12,2563,nessun risparmio / ignoto,nessuno,0.257,approvato,2,0.8
+20,2990,nessun risparmio / ignoto,garante,0.354,approvato,2,0.8
+20,2990,< 100 DM,nessuno,0.344,approvato,2,0.8
+9,2990,nessun risparmio / ignoto,nessuno,0.288,approvato,2,0.85
+6,3417,nessun risparmio / ignoto,nessuno,0.25,approvato,2,0.9
+12,2136,nessun risparmio / ignoto,nessuno,0.269,approvato,2,0.9
+12,4272,nessun risparmio / ignoto,garante,0.408,approvato,2,0.9
+12,4272,< 100 DM,nessuno,0.418,approvato,2,0.9
+20,2563,nessun risparmio / ignoto,garante,0.381,approvato,2,0.9
+20,2563,< 100 DM,nessuno,0.372,approvato,2,0.9
+9,2563,nessun risparmio / ignoto,nessuno,0.296,approvato,2,0.95
+6,2990,nessun risparmio / ignoto,nessuno,0.24,approvato,2,1.0
+20,2136,nessun risparmio / ignoto,garante,0.404,approvato,2,1.0
+20,2136,< 100 DM,nessuno,0.394,approvato,2,1.0
+20,4272,< 100 DM,garante,0.417,approvato,2,1.0
+9,2136,nessun risparmio / ignoto,nessuno,0.309,approvato,2,1.05
+9,4272,nessun risparmio / ignoto,garante,0.456,approvato,2,1.05
+9,4272,< 100 DM,nessuno,0.449,approvato,2,1.05
+6,2563,nessun risparmio / ignoto,nessuno,0.231,approvato,2,1.1
+18,4272,100-500 DM,nessuno,0.437,approvato,2,1.1
+20,3844,100-500 DM,nessuno,0.224,approvato,2,1.1
+6,2136,nessun risparmio / ignoto,nessuno,0.225,approvato,2,1.2
+6,4272,nessun risparmio / ignoto,garante,0.401,approvato,2,1.2
+6,4272,< 100 DM,nessuno,0.403,approvato,2,1.2
+20,3417,100-500 DM,nessuno,0.285,approvato,2,1.2
+15,4272,100-500 DM,nessuno,0.337,approvato,2,1.25
+20,2990,100-500 DM,nessuno,0.273,approvato,2,1.3
+12,4272,100-500 DM,nessuno,0.34,approvato,2,1.4
+20,2563,100-500 DM,nessuno,0.297,approvato,2,1.4
+20,2136,100-500 DM,nessuno,0.317,approvato,2,1.5
+20,4272,100-500 DM,garante,0.342,approvato,2,1.5
+9,4272,100-500 DM,nessuno,0.373,approvato,2,1.55
+18,4272,500-1.000 DM,nessuno,0.34,approvato,2,1.6
+20,3844,500-1.000 DM,nessuno,0.16,approvato,2,1.6
+6,4272,100-500 DM,nessuno,0.331,approvato,2,1.7
+20,3417,500-1.000 DM,nessuno,0.206,approvato,2,1.7
+15,4272,500-1.000 DM,nessuno,0.254,approvato,2,1.75
+20,2990,500-1.000 DM,nessuno,0.197,approvato,2,1.8
+12,4272,500-1.000 DM,nessuno,0.256,approvato,2,1.9
+20,2563,500-1.000 DM,nessuno,0.216,approvato,2,1.9
+20,2136,500-1.000 DM,nessuno,0.233,approvato,2,2.0
+20,4272,500-1.000 DM,garante,0.27,approvato,2,2.0
+9,4272,500-1.000 DM,nessuno,0.299,approvato,2,2.05
+18,4272,≥ 1.000 DM,nessuno,0.375,approvato,2,2.1
+20,3844,≥ 1.000 DM,nessuno,0.182,approvato,2,2.1
+6,4272,500-1.000 DM,nessuno,0.272,approvato,2,2.2
+20,3417,≥ 1.000 DM,nessuno,0.232,approvato,2,2.2
+15,4272,≥ 1.000 DM,nessuno,0.285,approvato,2,2.25
+20,2990,≥ 1.000 DM,nessuno,0.222,approvato,2,2.3
+12,4272,≥ 1.000 DM,nessuno,0.287,approvato,2,2.4
+20,2563,≥ 1.000 DM,nessuno,0.243,approvato,2,2.4
+20,2136,≥ 1.000 DM,nessuno,0.261,approvato,2,2.5
+20,4272,≥ 1.000 DM,garante,0.294,approvato,2,2.5
+9,4272,≥ 1.000 DM,nessuno,0.335,approvato,2,2.55
+6,4272,≥ 1.000 DM,nessuno,0.307,approvato,2,2.7
+18,3844,nessun risparmio / ignoto,garante,0.296,approvato,3,0.7
+18,3844,< 100 DM,nessuno,0.288,approvato,3,0.7
+18,3417,nessun risparmio / ignoto,garante,0.368,approvato,3,0.8
+18,3417,< 100 DM,nessuno,0.358,approvato,3,0.8
+15,3844,nessun risparmio / ignoto,garante,0.171,approvato,3,0.85
+15,3844,< 100 DM,nessuno,0.194,approvato,3,0.85
+18,2990,nessun risparmio / ignoto,garante,0.354,approvato,3,0.9
+18,2990,< 100 DM,nessuno,0.345,approvato,3,0.9
+15,3417,nessun risparmio / ignoto,garante,0.214,approvato,3,0.95
+15,3417,< 100 DM,nessuno,0.242,approvato,3,0.95
+12,3844,nessun risparmio / ignoto,garante,0.162,approvato,3,1.0
+12,3844,< 100 DM,nessuno,0.191,approvato,3,1.0
+18,2563,nessun risparmio / ignoto,garante,0.382,approvato,3,1.0
+18,2563,< 100 DM,nessuno,0.372,approvato,3,1.0
+15,2990,nessun risparmio / ignoto,garante,0.204,approvato,3,1.05
+15,2990,< 100 DM,nessuno,0.231,approvato,3,1.05
+12,3417,nessun risparmio / ignoto,garante,0.204,approvato,3,1.1
+12,3417,< 100 DM,nessuno,0.238,approvato,3,1.1
+18,2136,nessun risparmio / ignoto,garante,0.404,approvato,3,1.1
+18,2136,< 100 DM,nessuno,0.394,approvato,3,1.1
+18,4272,< 100 DM,garante,0.437,approvato,3,1.1
+20,3844,< 100 DM,garante,0.224,approvato,3,1.1
+9,3844,nessun risparmio / ignoto,garante,0.191,approvato,3,1.15
+9,3844,< 100 DM,nessuno,0.211,approvato,3,1.15
+15,2563,nessun risparmio / ignoto,garante,0.211,approvato,3,1.15
+15,2563,< 100 DM,nessuno,0.239,approvato,3,1.15
+12,2990,nessun risparmio / ignoto,garante,0.195,approvato,3,1.2
+12,2990,< 100 DM,nessuno,0.228,approvato,3,1.2
+18,3844,100-500 DM,nessuno,0.224,approvato,3,1.2
+20,3417,< 100 DM,garante,0.285,approvato,3,1.2
+9,3417,nessun risparmio / ignoto,garante,0.237,approvato,3,1.25
+9,3417,< 100 DM,nessuno,0.261,approvato,3,1.25
+15,2136,nessun risparmio / ignoto,garante,0.222,approvato,3,1.25
+15,2136,< 100 DM,nessuno,0.25,approvato,3,1.25
+15,4272,< 100 DM,garante,0.337,approvato,3,1.25
+6,3844,nessun risparmio / ignoto,garante,0.164,approvato,3,1.3
+6,3844,< 100 DM,nessuno,0.188,approvato,3,1.3
+12,2563,nessun risparmio / ignoto,garante,0.201,approvato,3,1.3
+12,2563,< 100 DM,nessuno,0.235,approvato,3,1.3
+18,3417,100-500 DM,nessuno,0.285,approvato,3,1.3
+20,2990,< 100 DM,garante,0.273,approvato,3,1.3
+9,2990,nessun risparmio / ignoto,garante,0.227,approvato,3,1.35
+9,2990,< 100 DM,nessuno,0.25,approvato,3,1.35
+15,3844,100-500 DM,nessuno,0.147,approvato,3,1.35
+6,3417,nessun risparmio / ignoto,garante,0.195,approvato,3,1.4
+6,3417,< 100 DM,nessuno,0.223,approvato,3,1.4
+12,2136,nessun risparmio / ignoto,garante,0.211,approvato,3,1.4
+12,2136,< 100 DM,nessuno,0.247,approvato,3,1.4
+12,4272,< 100 DM,garante,0.34,approvato,3,1.4
+18,2990,100-500 DM,nessuno,0.273,approvato,3,1.4
+20,2563,< 100 DM,garante,0.297,approvato,3,1.4
+9,2563,nessun risparmio / ignoto,garante,0.234,approvato,3,1.45
+9,2563,< 100 DM,nessuno,0.258,approvato,3,1.45
+15,3417,100-500 DM,nessuno,0.186,approvato,3,1.45
+6,2990,nessun risparmio / ignoto,garante,0.186,approvato,3,1.5
+6,2990,< 100 DM,nessuno,0.213,approvato,3,1.5
+12,3844,100-500 DM,nessuno,0.145,approvato,3,1.5
+18,2563,100-500 DM,nessuno,0.298,approvato,3,1.5
+20,2136,< 100 DM,garante,0.318,approvato,3,1.5
+9,2136,nessun risparmio / ignoto,garante,0.246,approvato,3,1.55
+9,2136,< 100 DM,nessuno,0.27,approvato,3,1.55
+9,4272,< 100 DM,garante,0.368,approvato,3,1.55
+15,2990,100-500 DM,nessuno,0.177,approvato,3,1.55
+6,2563,nessun risparmio / ignoto,garante,0.179,approvato,3,1.6
+6,2563,< 100 DM,nessuno,0.205,approvato,3,1.6
+12,3417,100-500 DM,nessuno,0.183,approvato,3,1.6
+18,2136,100-500 DM,nessuno,0.318,approvato,3,1.6
+18,4272,100-500 DM,garante,0.361,approvato,3,1.6
+20,3844,100-500 DM,garante,0.174,approvato,3,1.6
+9,3844,100-500 DM,nessuno,0.164,approvato,3,1.65
+15,2563,100-500 DM,nessuno,0.183,approvato,3,1.65
+6,2136,nessun risparmio / ignoto,garante,0.174,approvato,3,1.7
+6,2136,< 100 DM,nessuno,0.2,approvato,3,1.7
+6,4272,< 100 DM,garante,0.326,approvato,3,1.7
+12,2990,100-500 DM,nessuno,0.174,approvato,3,1.7
+18,3844,500-1.000 DM,nessuno,0.161,approvato,3,1.7
+20,3417,100-500 DM,garante,0.225,approvato,3,1.7
+9,3417,100-500 DM,nessuno,0.206,approvato,3,1.75
+15,2136,100-500 DM,nessuno,0.192,approvato,3,1.75
+15,4272,100-500 DM,garante,0.27,approvato,3,1.75
+6,3844,100-500 DM,nessuno,0.145,approvato,3,1.8
+12,2563,100-500 DM,nessuno,0.18,approvato,3,1.8
+18,3417,500-1.000 DM,nessuno,0.207,approvato,3,1.8
+20,2990,100-500 DM,garante,0.215,approvato,3,1.8
+9,2990,100-500 DM,nessuno,0.196,approvato,3,1.85
+15,3844,500-1.000 DM,nessuno,0.104,approvato,3,1.85
+6,3417,100-500 DM,nessuno,0.173,approvato,3,1.9
+12,2136,100-500 DM,nessuno,0.19,approvato,3,1.9
+12,4272,100-500 DM,garante,0.273,approvato,3,1.9
+18,2990,500-1.000 DM,nessuno,0.197,approvato,3,1.9
+20,2563,100-500 DM,garante,0.236,approvato,3,1.9
+9,2563,100-500 DM,nessuno,0.203,approvato,3,1.95
+15,3417,500-1.000 DM,nessuno,0.131,approvato,3,1.95
+6,2990,100-500 DM,nessuno,0.165,approvato,3,2.0
+12,3844,500-1.000 DM,nessuno,0.102,approvato,3,2.0
+18,2563,500-1.000 DM,nessuno,0.217,approvato,3,2.0
+20,2136,100-500 DM,garante,0.253,approvato,3,2.0
+9,2136,100-500 DM,nessuno,0.213,approvato,3,2.05
+9,4272,100-500 DM,garante,0.303,approvato,3,2.05
+15,2990,500-1.000 DM,nessuno,0.124,approvato,3,2.05
+6,2563,100-500 DM,nessuno,0.158,approvato,3,2.1
+12,3417,500-1.000 DM,nessuno,0.129,approvato,3,2.1
+18,2136,500-1.000 DM,nessuno,0.233,approvato,3,2.1
+18,4272,500-1.000 DM,garante,0.287,approvato,3,2.1
+20,3844,500-1.000 DM,garante,0.13,approvato,3,2.1
+9,3844,500-1.000 DM,nessuno,0.123,approvato,3,2.15
+15,2563,500-1.000 DM,nessuno,0.129,approvato,3,2.15
+6,2136,100-500 DM,nessuno,0.154,approvato,3,2.2
+6,4272,100-500 DM,garante,0.265,approvato,3,2.2
+12,2990,500-1.000 DM,nessuno,0.122,approvato,3,2.2
+18,3844,≥ 1.000 DM,nessuno,0.183,approvato,3,2.2
+20,3417,500-1.000 DM,garante,0.169,approvato,3,2.2
+9,3417,500-1.000 DM,nessuno,0.155,approvato,3,2.25
+15,2136,500-1.000 DM,nessuno,0.136,approvato,3,2.25
+15,4272,500-1.000 DM,garante,0.21,approvato,3,2.25
+6,3844,500-1.000 DM,nessuno,0.114,approvato,3,2.3
+12,2563,500-1.000 DM,nessuno,0.127,approvato,3,2.3
+18,3417,≥ 1.000 DM,nessuno,0.233,approvato,3,2.3
+20,2990,500-1.000 DM,garante,0.16,approvato,3,2.3
+9,2990,500-1.000 DM,nessuno,0.147,approvato,3,2.35
+15,3844,≥ 1.000 DM,nessuno,0.119,approvato,3,2.35
+6,3417,500-1.000 DM,nessuno,0.135,approvato,3,2.4
+12,2136,500-1.000 DM,nessuno,0.134,approvato,3,2.4
+12,4272,500-1.000 DM,garante,0.212,approvato,3,2.4
+18,2990,≥ 1.000 DM,nessuno,0.222,approvato,3,2.4
+20,2563,500-1.000 DM,garante,0.177,approvato,3,2.4
+9,2563,500-1.000 DM,nessuno,0.152,approvato,3,2.45
+15,3417,≥ 1.000 DM,nessuno,0.149,approvato,3,2.45
+6,2990,500-1.000 DM,nessuno,0.128,approvato,3,2.5
+12,3844,≥ 1.000 DM,nessuno,0.117,approvato,3,2.5
+18,2563,≥ 1.000 DM,nessuno,0.244,approvato,3,2.5
+20,2136,500-1.000 DM,garante,0.192,approvato,3,2.5
+9,2136,500-1.000 DM,nessuno,0.161,approvato,3,2.55
+9,4272,500-1.000 DM,garante,0.25,approvato,3,2.55
+15,2990,≥ 1.000 DM,nessuno,0.142,approvato,3,2.55
+6,2563,500-1.000 DM,nessuno,0.123,approvato,3,2.6
+12,3417,≥ 1.000 DM,nessuno,0.147,approvato,3,2.6
+18,2136,≥ 1.000 DM,nessuno,0.261,approvato,3,2.6
+18,4272,≥ 1.000 DM,garante,0.312,approvato,3,2.6
+20,3844,≥ 1.000 DM,garante,0.144,approvato,3,2.6
+9,3844,≥ 1.000 DM,nessuno,0.142,approvato,3,2.65
+15,2563,≥ 1.000 DM,nessuno,0.147,approvato,3,2.65
+6,2136,500-1.000 DM,nessuno,0.12,approvato,3,2.7
+6,4272,500-1.000 DM,garante,0.226,approvato,3,2.7
+12,2990,≥ 1.000 DM,nessuno,0.14,approvato,3,2.7
+20,3417,≥ 1.000 DM,garante,0.186,approvato,3,2.7
+9,3417,≥ 1.000 DM,nessuno,0.177,approvato,3,2.75
+15,2136,≥ 1.000 DM,nessuno,0.155,approvato,3,2.75
+15,4272,≥ 1.000 DM,garante,0.231,approvato,3,2.75
+6,3844,≥ 1.000 DM,nessuno,0.132,approvato,3,2.8
+12,2563,≥ 1.000 DM,nessuno,0.145,approvato,3,2.8
+20,2990,≥ 1.000 DM,garante,0.177,approvato,3,2.8
+9,2990,≥ 1.000 DM,nessuno,0.169,approvato,3,2.85
+6,3417,≥ 1.000 DM,nessuno,0.156,approvato,3,2.9
+12,2136,≥ 1.000 DM,nessuno,0.153,approvato,3,2.9
+12,4272,≥ 1.000 DM,garante,0.233,approvato,3,2.9
+20,2563,≥ 1.000 DM,garante,0.195,approvato,3,2.9
+9,2563,≥ 1.000 DM,nessuno,0.175,approvato,3,2.95
+6,2990,≥ 1.000 DM,nessuno,0.148,approvato,3,3.0
+20,2136,≥ 1.000 DM,garante,0.21,approvato,3,3.0
+9,2136,≥ 1.000 DM,nessuno,0.184,approvato,3,3.05
+9,4272,≥ 1.000 DM,garante,0.275,approvato,3,3.05
+6,2563,≥ 1.000 DM,nessuno,0.142,approvato,3,3.1
+6,2136,≥ 1.000 DM,nessuno,0.138,approvato,3,3.2
+6,4272,≥ 1.000 DM,garante,0.25,approvato,3,3.2
+18,3844,< 100 DM,garante,0.224,approvato,4,1.2
+18,3417,< 100 DM,garante,0.285,approvato,4,1.3
+15,3844,< 100 DM,garante,0.147,approvato,4,1.35
+18,2990,< 100 DM,garante,0.273,approvato,4,1.4
+15,3417,< 100 DM,garante,0.186,approvato,4,1.45
+12,3844,< 100 DM,garante,0.145,approvato,4,1.5
+18,2563,< 100 DM,garante,0.298,approvato,4,1.5
+15,2990,< 100 DM,garante,0.177,approvato,4,1.55
+12,3417,< 100 DM,garante,0.183,approvato,4,1.6
+18,2136,< 100 DM,garante,0.318,approvato,4,1.6
+9,3844,< 100 DM,garante,0.161,approvato,4,1.65
+15,2563,< 100 DM,garante,0.183,approvato,4,1.65
+12,2990,< 100 DM,garante,0.174,approvato,4,1.7
+18,3844,100-500 DM,garante,0.174,approvato,4,1.7
+9,3417,< 100 DM,garante,0.202,approvato,4,1.75
+15,2136,< 100 DM,garante,0.193,approvato,4,1.75
+6,3844,< 100 DM,garante,0.142,approvato,4,1.8
+12,2563,< 100 DM,garante,0.18,approvato,4,1.8
+18,3417,100-500 DM,garante,0.225,approvato,4,1.8
+9,2990,< 100 DM,garante,0.193,approvato,4,1.85
+15,3844,100-500 DM,garante,0.112,approvato,4,1.85
+6,3417,< 100 DM,garante,0.17,approvato,4,1.9
+12,2136,< 100 DM,garante,0.19,approvato,4,1.9
+18,2990,100-500 DM,garante,0.215,approvato,4,1.9
+9,2563,< 100 DM,garante,0.199,approvato,4,1.95
+15,3417,100-500 DM,garante,0.142,approvato,4,1.95
+6,2990,< 100 DM,garante,0.162,approvato,4,2.0
+12,3844,100-500 DM,garante,0.11,approvato,4,2.0
+18,2563,100-500 DM,garante,0.236,approvato,4,2.0
+9,2136,< 100 DM,garante,0.209,approvato,4,2.05
+15,2990,100-500 DM,garante,0.135,approvato,4,2.05
+6,2563,< 100 DM,garante,0.155,approvato,4,2.1
+12,3417,100-500 DM,garante,0.14,approvato,4,2.1
+18,2136,100-500 DM,garante,0.253,approvato,4,2.1
+9,3844,100-500 DM,garante,0.125,approvato,4,2.15
+15,2563,100-500 DM,garante,0.14,approvato,4,2.15
+6,2136,< 100 DM,garante,0.151,approvato,4,2.2
+12,2990,100-500 DM,garante,0.133,approvato,4,2.2
+18,3844,500-1.000 DM,garante,0.13,approvato,4,2.2
+9,3417,100-500 DM,garante,0.159,approvato,4,2.25
+15,2136,100-500 DM,garante,0.148,approvato,4,2.25
+6,3844,100-500 DM,garante,0.11,approvato,4,2.3
+12,2563,100-500 DM,garante,0.138,approvato,4,2.3
+18,3417,500-1.000 DM,garante,0.169,approvato,4,2.3
+9,2990,100-500 DM,garante,0.151,approvato,4,2.35
+15,3844,500-1.000 DM,garante,0.083,approvato,4,2.35
+6,3417,100-500 DM,garante,0.133,approvato,4,2.4
+12,2136,100-500 DM,garante,0.146,approvato,4,2.4
+18,2990,500-1.000 DM,garante,0.161,approvato,4,2.4
+9,2563,100-500 DM,garante,0.156,approvato,4,2.45
+15,3417,500-1.000 DM,garante,0.105,approvato,4,2.45
+6,2990,100-500 DM,garante,0.126,approvato,4,2.5
+12,3844,500-1.000 DM,garante,0.081,approvato,4,2.5
+18,2563,500-1.000 DM,garante,0.178,approvato,4,2.5
+9,2136,100-500 DM,garante,0.165,approvato,4,2.55
+15,2990,500-1.000 DM,garante,0.1,approvato,4,2.55
+6,2563,100-500 DM,garante,0.121,approvato,4,2.6
+12,3417,500-1.000 DM,garante,0.103,approvato,4,2.6
+18,2136,500-1.000 DM,garante,0.192,approvato,4,2.6
+9,3844,500-1.000 DM,garante,0.099,approvato,4,2.65
+15,2563,500-1.000 DM,garante,0.104,approvato,4,2.65
+6,2136,100-500 DM,garante,0.117,approvato,4,2.7
+12,2990,500-1.000 DM,garante,0.098,approvato,4,2.7
+18,3844,≥ 1.000 DM,garante,0.144,approvato,4,2.7
+9,3417,500-1.000 DM,garante,0.125,approvato,4,2.75
+15,2136,500-1.000 DM,garante,0.11,approvato,4,2.75
+6,3844,500-1.000 DM,garante,0.091,approvato,4,2.8
+12,2563,500-1.000 DM,garante,0.102,approvato,4,2.8
+18,3417,≥ 1.000 DM,garante,0.186,approvato,4,2.8
+9,2990,500-1.000 DM,garante,0.119,approvato,4,2.85
+15,3844,≥ 1.000 DM,garante,0.093,approvato,4,2.85
+6,3417,500-1.000 DM,garante,0.109,approvato,4,2.9
+12,2136,500-1.000 DM,garante,0.108,approvato,4,2.9
+18,2990,≥ 1.000 DM,garante,0.177,approvato,4,2.9
+9,2563,500-1.000 DM,garante,0.123,approvato,4,2.95
+15,3417,≥ 1.000 DM,garante,0.117,approvato,4,2.95
+6,2990,500-1.000 DM,garante,0.103,approvato,4,3.0
+12,3844,≥ 1.000 DM,garante,0.091,approvato,4,3.0
+18,2563,≥ 1.000 DM,garante,0.195,approvato,4,3.0
+9,2136,500-1.000 DM,garante,0.13,approvato,4,3.05
+15,2990,≥ 1.000 DM,garante,0.111,approvato,4,3.05
+6,2563,500-1.000 DM,garante,0.099,approvato,4,3.1
+12,3417,≥ 1.000 DM,garante,0.115,approvato,4,3.1
+18,2136,≥ 1.000 DM,garante,0.211,approvato,4,3.1
+9,3844,≥ 1.000 DM,garante,0.111,approvato,4,3.15
+15,2563,≥ 1.000 DM,garante,0.115,approvato,4,3.15
+6,2136,500-1.000 DM,garante,0.096,approvato,4,3.2
+12,2990,≥ 1.000 DM,garante,0.109,approvato,4,3.2
+9,3417,≥ 1.000 DM,garante,0.14,approvato,4,3.25
+15,2136,≥ 1.000 DM,garante,0.122,approvato,4,3.25
+6,3844,≥ 1.000 DM,garante,0.103,approvato,4,3.3
+12,2563,≥ 1.000 DM,garante,0.113,approvato,4,3.3
+9,2990,≥ 1.000 DM,garante,0.133,approvato,4,3.35
+6,3417,≥ 1.000 DM,garante,0.122,approvato,4,3.4
+12,2136,≥ 1.000 DM,garante,0.12,approvato,4,3.4
+9,2563,≥ 1.000 DM,garante,0.138,approvato,4,3.45
+6,2990,≥ 1.000 DM,garante,0.116,approvato,4,3.5
+9,2136,≥ 1.000 DM,garante,0.145,approvato,4,3.55
+6,2563,≥ 1.000 DM,garante,0.111,approvato,4,3.6
+6,2136,≥ 1.000 DM,garante,0.108,approvato,4,3.7

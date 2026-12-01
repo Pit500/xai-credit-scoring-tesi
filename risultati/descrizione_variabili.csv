@@ -1,0 +1,21 @@
+variabile,tipo,valori
+Saldo conto corrente,categoriale (4),saldo < 0 DM; saldo ≥ 200 DM o stipendio accreditato; 0 ≤ saldo < 200 DM; nessun conto corrente
+Durata del prestito (mesi),numerica,da 4 a 72 (mediana 18)
+Storia creditizia,categoriale (5),tutti i crediti presso la banca rimborsati; conto critico / altri crediti altrove; ritardi di pagamento in passato; crediti in essere rimborsati regolarmente; nessun credito / tutti rimborsati regolarmente
+Finalità del prestito,categoriale (10),attività; auto nuova; auto usata; elettrodomestici; mobili e arredi; altro; radio e televisione; riparazioni; riqualificazione; vacanze
+Importo richiesto (DM),numerica,da 250 a 18424 (mediana 2319.5)
+Risparmi,categoriale (5),< 100 DM; ≥ 1.000 DM; 100-500 DM; 500-1.000 DM; nessun risparmio / ignoto
+Anzianità lavorativa,categoriale (5),1-4 anni; 4-7 anni; < 1 anno; ≥ 7 anni; disoccupato
+Rata / reddito disponibile,categoriale (4),20-25%; 25-35%; < 20%; ≥ 35%
+Stato civile e sesso,categoriale (4),donna non nubile o uomo celibe; donna nubile; uomo divorziato o separato; uomo coniugato o vedovo
+Garanti o coobbligati,categoriale (3),coobbligato; garante; nessuno
+Anni nella residenza attuale,categoriale (4),1-4 anni; 4-7 anni; < 1 anno; ≥ 7 anni
+Patrimonio,categoriale (4),risparmio edilizio o assicurazione vita; auto o altro; immobili; nessuno o sconosciuto
+Età,numerica,da 19 a 75 (mediana 33)
+Altri finanziamenti rateali,categoriale (3),presso banche; nessuno; presso negozi
+Abitazione,categoriale (3),gratuita; di proprietà; in affitto
+Numero di crediti in essere,categoriale (4),1; 2–3; 4–5; ≥ 6
+Professione,categoriale (4),"dirigente, autonomo o altamente qualificato; impiegato qualificato; disoccupato o non qualificato (non residente); non qualificato (residente)"
+Persone a carico,categoriale (2),da 0 a 2; 3 o più
+Telefono intestato,categoriale (2),no; sì
+Lavoratore straniero,categoriale (2),no; sì

@@ -1,0 +1,2 @@
+# Solo per riscaricare e convertire i dati dalle fonti originali (python prepara_dati.py --scarica)
+pyreadr

@@ -1,0 +1,17 @@
+durata_mesi,importo_DM,risparmi,garanti,p_insolvenza,esito,n_modifiche,costo
+20,4272,nessun risparmio / ignoto,nessuno,0.615,respinto,0,0.0
+18,4272,nessun risparmio / ignoto,nessuno,0.635,respinto,1,0.1
+20,3844,nessun risparmio / ignoto,nessuno,0.37,approvato,1,0.1
+20,3417,nessun risparmio / ignoto,nessuno,0.448,approvato,1,0.2
+15,4272,nessun risparmio / ignoto,nessuno,0.494,approvato,1,0.25
+20,2990,nessun risparmio / ignoto,nessuno,0.434,approvato,1,0.3
+12,4272,nessun risparmio / ignoto,nessuno,0.486,approvato,1,0.4
+20,2563,nessun risparmio / ignoto,nessuno,0.463,approvato,1,0.4
+20,2136,nessun risparmio / ignoto,nessuno,0.487,approvato,1,0.5
+20,4272,nessun risparmio / ignoto,garante,0.533,respinto,1,0.5
+20,4272,< 100 DM,nessuno,0.499,approvato,1,0.5
+9,4272,nessun risparmio / ignoto,nessuno,0.535,respinto,1,0.55
+6,4272,nessun risparmio / ignoto,nessuno,0.479,approvato,1,0.7
+20,4272,100-500 DM,nessuno,0.416,approvato,1,1.0
+20,4272,500-1.000 DM,nessuno,0.321,approvato,1,1.5
+20,4272,≥ 1.000 DM,nessuno,0.356,approvato,1,2.0

@@ -1,0 +1,571 @@
+{
+ "n": 1000,
+ "n_good": 700,
+ "n_bad": 300,
+ "bad_rate": 0.3,
+ "n_colonne_one_hot": 71,
+ "prestazioni_lr": {
+  "auc": 0.769,
+  "accuratezza": 0.753,
+  "brier": 0.172
+ },
+ "prestazioni_xgb": {
+  "auc": 0.778,
+  "accuratezza": 0.759,
+  "brier": 0.168
+ },
+ "prestazioni_xgb_monotono": {
+  "auc": 0.773,
+  "accuratezza": 0.749,
+  "brier": 0.171
+ },
+ "auc_blocchi_lr": [
+  0.734,
+  0.818,
+  0.79,
+  0.802,
+  0.722
+ ],
+ "auc_blocchi_xgb": [
+  0.754,
+  0.806,
+  0.773,
+  0.837,
+  0.737
+ ],
+ "importanza_shap_xgb": {
+  "status": 0.7062,
+  "duration": 0.432,
+  "amount": 0.335,
+  "purpose": 0.3123,
+  "savings": 0.2733,
+  "credit_history": 0.2418,
+  "age": 0.1711,
+  "employment_duration": 0.1629,
+  "installment_rate": 0.1468,
+  "personal_status_sex": 0.1402,
+  "present_residence": 0.1303,
+  "property": 0.1267,
+  "housing": 0.1124,
+  "other_installment_plans": 0.1025,
+  "other_debtors": 0.0792,
+  "telephone": 0.0627,
+  "number_credits": 0.0435,
+  "people_liable": 0.0415,
+  "foreign_worker": 0.0396,
+  "job": 0.0366
+ },
+ "importanza_shap_lr": {
+  "status": 0.7129,
+  "credit_history": 0.4072,
+  "purpose": 0.3902,
+  "savings": 0.3627,
+  "installment_rate": 0.3115,
+  "personal_status_sex": 0.2715,
+  "duration": 0.2657,
+  "amount": 0.238,
+  "present_residence": 0.1875,
+  "employment_duration": 0.1784,
+  "number_credits": 0.1702,
+  "property": 0.1619,
+  "housing": 0.1421,
+  "telephone": 0.1268,
+  "other_installment_plans": 0.1242,
+  "age": 0.1113,
+  "foreign_worker": 0.0981,
+  "other_debtors": 0.0907,
+  "people_liable": 0.066,
+  "job": 0.0429
+ },
+ "spearman_graduatorie": 0.817,
+ "prime5_xgb": [
+  "status",
+  "duration",
+  "amount",
+  "purpose",
+  "savings"
+ ],
+ "prime5_lr": [
+  "status",
+  "credit_history",
+  "purpose",
+  "savings",
+  "installment_rate"
+ ],
+ "quota_prime5_xgb": 0.557,
+ "dipendenza_durata": {
+  "(0, 12]": -0.631,
+  "(12, 24]": 0.039,
+  "(24, 36]": 0.419,
+  "(36, 72]": 0.824
+ },
+ "dipendenza_eta": {
+  "(18, 25]": 0.298,
+  "(25, 35]": -0.017,
+  "(35, 50]": -0.149,
+  "(50, 75]": -0.218
+ },
+ "dipendenza_importo": {
+  "(0, 1500]": 0.156,
+  "(1500, 4000]": -0.346,
+  "(4000, 8000]": 0.096,
+  "(8000, 20000]": 0.85
+ },
+ "shap_per_categoria_status": {
+  "saldo ≥ 200 DM o stipendio accreditato": -1.012,
+  "0 ≤ saldo < 200 DM": -0.221,
+  "saldo < 0 DM": 0.305,
+  "nessun conto corrente": 0.771
+ },
+ "shap_per_categoria_credit_history": {
+  "tutti i crediti presso la banca rimborsati": -0.492,
+  "nessun credito / tutti rimborsati regolarmente": 0.069,
+  "crediti in essere rimborsati regolarmente": 0.07,
+  "conto critico / altri crediti altrove": 0.58,
+  "ritardi di pagamento in passato": 0.637
+ },
+ "shap_per_categoria_savings": {
+  "500-1.000 DM": -0.763,
+  "≥ 1.000 DM": -0.546,
+  "100-500 DM": -0.112,
+  "< 100 DM": -0.077,
+  "nessun risparmio / ignoto": 0.199
+ },
+ "holdout_n_addestramento": 800,
+ "holdout_n_prova": 200,
+ "holdout_auc": 0.775,
+ "holdout_respinti": 46,
+ "holdout_respinti_buoni": 17,
+ "respinti_buoni_p_min": 0.506,
+ "respinti_buoni_p_max": 0.881,
+ "respinti_buoni_p_mediana": 0.603,
+ "caso_indice_dataset": 638,
+ "caso_p_insolvenza": 0.615,
+ "caso_profilo": {
+  "Saldo conto corrente": "nessun conto corrente",
+  "Durata del prestito (mesi)": 20,
+  "Storia creditizia": "tutti i crediti presso la banca rimborsati",
+  "Finalità del prestito": "auto usata",
+  "Importo richiesto (DM)": 4272,
+  "Risparmi": "nessun risparmio / ignoto",
+  "Anzianità lavorativa": "≥ 7 anni",
+  "Rata / reddito disponibile": "≥ 35%",
+  "Stato civile e sesso": "donna non nubile o uomo celibe",
+  "Garanti o coobbligati": "nessuno",
+  "Anni nella residenza attuale": "≥ 7 anni",
+  "Patrimonio": "auto o altro",
+  "Età": 24,
+  "Altri finanziamenti rateali": "nessuno",
+  "Abitazione": "in affitto",
+  "Numero di crediti in essere": "2–3",
+  "Professione": "impiegato qualificato",
+  "Persone a carico": "da 0 a 2",
+  "Telefono intestato": "no",
+  "Lavoratore straniero": "no"
+ },
+ "shap_valore_base_logodds": -0.839,
+ "shap_valore_base_p": 0.302,
+ "shap_locale": {
+  "status": 0.732,
+  "credit_history": -0.575,
+  "amount": 0.416,
+  "savings": 0.252,
+  "personal_status_sex": 0.201,
+  "age": 0.166,
+  "installment_rate": -0.162,
+  "number_credits": 0.144,
+  "present_residence": -0.125,
+  "job": 0.112,
+  "housing": -0.075,
+  "telephone": 0.073,
+  "property": 0.056,
+  "purpose": 0.049,
+  "other_installment_plans": -0.047,
+  "duration": 0.041,
+  "other_debtors": 0.026,
+  "foreign_worker": 0.02,
+  "employment_duration": 0.005,
+  "people_liable": -0.004
+ },
+ "shap_stato_civile_piu_eta": 0.368,
+ "p_senza_stato_civile_ed_eta": 0.525,
+ "lime_ripetizione_0": [
+  {
+   "variabile": "status",
+   "peso": 0.171,
+   "condizione_lime": "status=L1=0"
+  },
+  {
+   "variabile": "purpose",
+   "peso": 0.16,
+   "condizione_lime": "purpose=L1=0"
+  },
+  {
+   "variabile": "amount",
+   "peso": 0.126,
+   "condizione_lime": "amount > 3922.00"
+  },
+  {
+   "variabile": "credit_history",
+   "peso": -0.091,
+   "condizione_lime": "credit_history=L0=1"
+  },
+  {
+   "variabile": "status",
+   "peso": 0.089,
+   "condizione_lime": "status=L3=1"
+  }
+ ],
+ "lime_jaccard_medio": 0.92,
+ "lime_jaccard_minimo": 0.6,
+ "lime_shap_fattori_comuni_su5": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "lime_unione_variabili": [
+  "amount",
+  "credit_history",
+  "purpose",
+  "savings",
+  "status"
+ ],
+ "cf_combinazioni": 360,
+ "cf_combinazioni_approvate": 354,
+ "cf_modifiche_singole": [
+  {
+   "durata_mesi": 20,
+   "importo_DM": 4272,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.615,
+   "esito": "respinto",
+   "n_modifiche": 0,
+   "costo": 0.0
+  },
+  {
+   "durata_mesi": 18,
+   "importo_DM": 4272,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.635,
+   "esito": "respinto",
+   "n_modifiche": 1,
+   "costo": 0.1
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 3844,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.37,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.1
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 3417,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.448,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.2
+  },
+  {
+   "durata_mesi": 15,
+   "importo_DM": 4272,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.494,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.25
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 2990,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.434,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.3
+  },
+  {
+   "durata_mesi": 12,
+   "importo_DM": 4272,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.486,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.4
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 2563,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.463,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.4
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 2136,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.487,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.5
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 4272,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "garante",
+   "p_insolvenza": 0.533,
+   "esito": "respinto",
+   "n_modifiche": 1,
+   "costo": 0.5
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 4272,
+   "risparmi": "< 100 DM",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.499,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.5
+  },
+  {
+   "durata_mesi": 9,
+   "importo_DM": 4272,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.535,
+   "esito": "respinto",
+   "n_modifiche": 1,
+   "costo": 0.55
+  },
+  {
+   "durata_mesi": 6,
+   "importo_DM": 4272,
+   "risparmi": "nessun risparmio / ignoto",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.479,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 0.7
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 4272,
+   "risparmi": "100-500 DM",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.416,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 1.0
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 4272,
+   "risparmi": "500-1.000 DM",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.321,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 1.5
+  },
+  {
+   "durata_mesi": 20,
+   "importo_DM": 4272,
+   "risparmi": "≥ 1.000 DM",
+   "garanti": "nessuno",
+   "p_insolvenza": 0.356,
+   "esito": "approvato",
+   "n_modifiche": 1,
+   "costo": 2.0
+  }
+ ],
+ "cf_migliore": {
+  "durata_mesi": 20,
+  "importo_DM": 3844,
+  "risparmi": "nessun risparmio / ignoto",
+  "garanti": "nessuno",
+  "p_insolvenza": 0.37,
+  "esito": "approvato",
+  "n_modifiche": 1,
+  "costo": 0.1
+ },
+ "monotono_caso_p_originale": 0.465,
+ "monotono_caso_p_per_importo": {
+  "2136": 0.337,
+  "2563": 0.337,
+  "2990": 0.337,
+  "3417": 0.337,
+  "3844": 0.337,
+  "4272": 0.465
+ },
+ "n_giovani": 190,
+ "n_stranieri": 37,
+ "insolvenza_giovani": 0.421,
+ "insolvenza_altri": 0.272,
+ "insolvenza_stranieri": 0.108,
+ "insolvenza_non_stranieri": 0.307,
+ "equita_eta_xgb": {
+  "protetto": {
+   "quota_buoni_pagatori": 0.579,
+   "tasso_approvazione": 0.626,
+   "buoni_approvati": 0.764,
+   "cattivi_approvati": 0.438
+  },
+  "riferimento": {
+   "quota_buoni_pagatori": 0.728,
+   "tasso_approvazione": 0.8,
+   "buoni_approvati": 0.897,
+   "cattivi_approvati": 0.541
+  },
+  "rapporto_approvazione": 0.782,
+  "differenza_buoni_approvati_punti": -13.3,
+  "differenza_cattivi_approvati_punti": -10.3
+ },
+ "equita_eta_lr": {
+  "protetto": {
+   "quota_buoni_pagatori": 0.579,
+   "tasso_approvazione": 0.632,
+   "buoni_approvati": 0.745,
+   "cattivi_approvati": 0.475
+  },
+  "riferimento": {
+   "quota_buoni_pagatori": 0.728,
+   "tasso_approvazione": 0.789,
+   "buoni_approvati": 0.888,
+   "cattivi_approvati": 0.523
+  },
+  "rapporto_approvazione": 0.801,
+  "differenza_buoni_approvati_punti": -14.3,
+  "differenza_cattivi_approvati_punti": -4.8
+ },
+ "equita_stranieri_xgb": {
+  "protetto": {
+   "quota_buoni_pagatori": 0.892,
+   "tasso_approvazione": 0.865,
+   "buoni_approvati": 0.939,
+   "cattivi_approvati": 0.25
+  },
+  "riferimento": {
+   "quota_buoni_pagatori": 0.693,
+   "tasso_approvazione": 0.763,
+   "buoni_approvati": 0.873,
+   "cattivi_approvati": 0.517
+  },
+  "rapporto_approvazione": 1.134,
+  "differenza_buoni_approvati_punti": 6.6,
+  "differenza_cattivi_approvati_punti": -26.7
+ },
+ "prestazioni_xgb_senza_sensibili": {
+  "auc": 0.79,
+  "accuratezza": 0.771,
+  "brier": 0.162
+ },
+ "equita_eta_xgb_senza_sensibili": {
+  "protetto": {
+   "quota_buoni_pagatori": 0.579,
+   "tasso_approvazione": 0.679,
+   "buoni_approvati": 0.809,
+   "cattivi_approvati": 0.5
+  },
+  "riferimento": {
+   "quota_buoni_pagatori": 0.728,
+   "tasso_approvazione": 0.785,
+   "buoni_approvati": 0.897,
+   "cattivi_approvati": 0.486
+  },
+  "rapporto_approvazione": 0.865,
+  "differenza_buoni_approvati_punti": -8.8,
+  "differenza_cattivi_approvati_punti": 1.4
+ },
+ "proxy_auc_giovani": 0.794,
+ "proxy_variabili_principali": {
+  "Abitazione": 0.546,
+  "Anzianità lavorativa": 0.451,
+  "Persone a carico": 0.344,
+  "Saldo conto corrente": 0.321,
+  "Finalità del prestito": 0.32
+ },
+ "statlog_storia_creditizia": {
+  "nessun credito / tutti rimborsati regolarmente": {
+   "shap_medio": 0.654,
+   "tasso_insolvenza": 0.625,
+   "n": 40
+  },
+  "tutti i crediti presso questa banca rimborsati": {
+   "shap_medio": 0.625,
+   "tasso_insolvenza": 0.571,
+   "n": 49
+  },
+  "crediti in essere rimborsati regolarmente finora": {
+   "shap_medio": 0.087,
+   "tasso_insolvenza": 0.319,
+   "n": 530
+  },
+  "ritardi di pagamento in passato": {
+   "shap_medio": 0.055,
+   "tasso_insolvenza": 0.318,
+   "n": 88
+  },
+  "conto critico / altri crediti altrove": {
+   "shap_medio": -0.548,
+   "tasso_insolvenza": 0.171,
+   "n": 293
+  }
+ },
+ "statlog_saldo_conto": {
+  "saldo < 0 DM": {
+   "shap_medio": 0.748,
+   "tasso_insolvenza": 0.493,
+   "n": 274
+  },
+  "0 ≤ saldo < 200 DM": {
+   "shap_medio": 0.326,
+   "tasso_insolvenza": 0.39,
+   "n": 269
+  },
+  "saldo ≥ 200 DM": {
+   "shap_medio": -0.133,
+   "tasso_insolvenza": 0.222,
+   "n": 63
+  },
+  "nessun conto corrente": {
+   "shap_medio": -1.056,
+   "tasso_insolvenza": 0.117,
+   "n": 394
+  }
+ },
+ "statlog_auc": 0.788,
+ "versioni": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "xgboost": "3.4.1",
+  "shap": "0.54.1",
+  "lime": "0.2.0.1",
+  "matplotlib": "3.11.2"
+ }
+}

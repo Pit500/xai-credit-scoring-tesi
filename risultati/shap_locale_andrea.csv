@@ -1,0 +1,21 @@
+variabile,valore,contributo_shap_logodds
+Saldo conto corrente,nessun conto corrente,0.732
+Storia creditizia,tutti i crediti presso la banca rimborsati,-0.575
+Importo richiesto (DM),4272,0.416
+Risparmi,nessun risparmio / ignoto,0.252
+Stato civile e sesso,donna non nubile o uomo celibe,0.201
+Età,24,0.166
+Rata / reddito disponibile,≥ 35%,-0.162
+Numero di crediti in essere,2–3,0.144
+Anni nella residenza attuale,≥ 7 anni,-0.125
+Professione,impiegato qualificato,0.112
+Abitazione,in affitto,-0.075
+Telefono intestato,no,0.073
+Patrimonio,auto o altro,0.056
+Finalità del prestito,auto usata,0.049
+Altri finanziamenti rateali,nessuno,-0.047
+Durata del prestito (mesi),20,0.041
+Garanti o coobbligati,nessuno,0.026
+Lavoratore straniero,no,0.02
+Anzianità lavorativa,≥ 7 anni,0.005
+Persone a carico,da 0 a 2,-0.004

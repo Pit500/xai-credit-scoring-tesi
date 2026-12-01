@@ -1,0 +1,12 @@
+# Ambiente conda alternativo a requirements.txt:
+#   conda env create -f environment.yml
+#   conda activate xai-tesi
+name: xai-tesi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - notebook
+  - pip:
+      - -r requirements.txt
